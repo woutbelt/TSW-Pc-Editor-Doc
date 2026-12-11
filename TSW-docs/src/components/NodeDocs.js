@@ -35,15 +35,17 @@ export function Parm({ name, id, def, type, tags, children }) {
 }
 
 export function NodeInput({ name, type, children }) {
+  const anchorId = name.replace(/[\s/]+/g, '-').toLowerCase();
+
   return (
-    <div className="h-input">
+    <div className="h-input" id={anchorId}>
       <div className="h-input-header">
         <span className="h-input-name">{name}</span>
         {type && <span className="h-input-type">({type})</span>}
       </div>
-      <div className="h-input-body">
-        {children}
-      </div>
+      {children != null && children !== false && (
+        <div className="h-input-body">{children}</div>
+      )}
     </div>
   );
 }

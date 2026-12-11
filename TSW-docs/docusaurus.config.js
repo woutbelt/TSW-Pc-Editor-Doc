@@ -37,12 +37,8 @@ const config = {
       respectPrefersColorScheme: false,
     },
     navbar: {
-      title: 'SimuGraph',
+      title: 'TSW PC Editor Docs',
       items: [],
-    },
-    footer: {
-      style: 'dark',
-      copyright: `Copyright © ${new Date().getFullYear()} SimuGraph.`,
     },
     prism: { 
       theme: prismThemes.vsDark,
