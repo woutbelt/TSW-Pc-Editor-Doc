@@ -1,0 +1,126 @@
+:root {
+  --ifm-font-family-base: 'Open Sans', Helvetica, Arial, sans-serif;
+  --ifm-font-family-monospace: 'Roboto Mono', Consolas, monospace;
+  --ifm-font-size-base: 15px;
+  --ifm-line-height-base: 1.6;
+  --ifm-color-primary: #e8760c;          /* orange accent */
+  --ifm-color-primary-dark: #d26a0a;
+  --ifm-link-color: #1a6fb3;             /* links are blue, not orange */
+  --ifm-link-hover-color: #e8760c;
+  --ifm-link-decoration: none;
+  --ifm-background-color: #ffffff;
+  --ifm-color-content: #333;
+  --ifm-heading-color: #222;
+  --ifm-heading-font-weight: 400;
+  --ifm-code-font-size: 90%;
+  --ifm-navbar-height: 3rem;
+  --ifm-navbar-background-color: #2e2e2e;
+  --ifm-container-width-xl: 1400px;
+  --doc-sidebar-width: 280px;
+}
+
+/* ---------- Top bar ---------- */
+.navbar {
+  box-shadow: none;
+  border-bottom: 2px solid var(--ifm-color-primary);
+}
+.navbar .navbar__title,
+.navbar .navbar__link { color: #eee; font-weight: 400; }
+.navbar .navbar__link:hover,
+.navbar .navbar__link--active { color: var(--ifm-color-primary); }
+
+/* ---------- Sidebar ---------- */
+.theme-doc-sidebar-container {
+  background: #f4f4f4;
+  border-right: 1px solid #ddd !important;
+}
+.menu { padding: 0.75rem 0.5rem; font-size: 0.9rem; }
+.menu__link {
+  border-radius: 0;
+  padding: 0.25rem 0.6rem;
+  color: #444;
+}
+.menu__link:hover { background: #e6e6e6; }
+.menu__link--active:not(.menu__link--sublist) {
+  background: #fff;
+  color: #000;
+  font-weight: 600;
+  border-left: 3px solid var(--ifm-color-primary);
+}
+
+/* ---------- Content column ---------- */
+.theme-doc-markdown { max-width: 52rem; }
+article { padding-top: 0.5rem; }
+
+h1 {
+  font-size: 2rem;
+  font-weight: 300;
+  margin-bottom: 0.5rem;
+}
+h2 {
+  font-size: 1.4rem;
+  font-weight: 400;
+  margin-top: 2.2rem;
+  padding-bottom: 0.25rem;
+  border-bottom: 1px solid #ccc;
+}
+h3 {
+  font-size: 1.1rem;
+  font-weight: 600;
+  color: #444;
+  margin-top: 1.6rem;
+}
+
+/* Remove the "---" rules; H2 already has an underline */
+hr { display: none; }
+
+/* ---------- Node summary (first admonition) ---------- */
+.theme-admonition {
+  border: 1px solid #d6d6d6;
+  border-left: 4px solid var(--ifm-color-primary);
+  border-radius: 0;
+  background: #fafafa;
+  box-shadow: none;
+  font-size: 0.92rem;
+}
+.theme-admonition-info { border-left-color: #888; }
+.theme-admonition-tip  { border-left-color: #3a9a4a; }
+
+/* ---------- Tables ---------- */
+table {
+  display: table;
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.9rem;
+}
+table thead tr { background: #e9e9e9; }
+table th {
+  text-align: left;
+  font-weight: 600;
+  border: 1px solid #d0d0d0;
+}
+table td { border: 1px solid #e0e0e0; }
+table tr:nth-child(2n) { background: #fafafa; }
+table tr:nth-child(2n) { background: #fafafa; }
+
+/* ---------- Code ---------- */
+code {
+  background: #f1f1f1;
+  border: 1px solid #e2e2e2;
+  color: #b4361b;
+  padding: 0 0.3em;
+}
+
+/* ---------- Images ---------- */
+article img {
+  border: 1px solid #ddd;
+  padding: 4px;
+  background: #fff;
+}
+
+/* ---------- Right-hand TOC ---------- */
+.table-of-contents__link { font-size: 0.82rem; color: #555; }
+.table-of-contents__link--active { color: var(--ifm-color-primary); font-weight: 600; }
+
+/* ---------- Footer ---------- */
+.footer { background: #2e2e2e; }

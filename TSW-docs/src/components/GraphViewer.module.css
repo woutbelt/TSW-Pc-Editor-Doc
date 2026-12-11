@@ -1,0 +1,84 @@
+/** GraphViewer — pan & zoom viewer for large node graphs */
+
+.viewer {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  margin: 1rem 0;
+}
+
+.viewport {
+  overflow: hidden;
+  border: 1px solid var(--ifm-color-emphasis-300);
+  border-radius: var(--ifm-border-radius, 6px);
+  background:
+    repeating-linear-gradient(
+      0deg,
+      transparent,
+      transparent 39px,
+      var(--ifm-color-emphasis-200) 39px,
+      var(--ifm-color-emphasis-200) 40px
+    ),
+    repeating-linear-gradient(
+      90deg,
+      transparent,
+      transparent 39px,
+      var(--ifm-color-emphasis-200) 39px,
+      var(--ifm-color-emphasis-200) 40px
+    ),
+    var(--ifm-background-color);
+  cursor: grab;
+  touch-action: none;
+  user-select: none;
+  outline-offset: 2px;
+}
+
+.viewport:focus-visible {
+  outline: 2px solid var(--ifm-color-primary);
+}
+
+.grabbing {
+  cursor: grabbing;
+}
+
+.graphImage {
+  display: block;
+  transform-origin: 0 0;
+  will-change: transform;
+  pointer-events: none;
+  max-width: none !important;
+}
+
+.controls {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.controls button {
+  padding: 0.25rem 0.75rem;
+  border: 1px solid var(--ifm-color-emphasis-300);
+  border-radius: 4px;
+  background: var(--ifm-background-color);
+  color: var(--ifm-font-color-base);
+  cursor: pointer;
+  font-size: 0.9rem;
+  line-height: 1.4;
+}
+
+.controls button:hover {
+  background: var(--ifm-color-emphasis-200);
+}
+
+.fullSizeLink {
+  font-size: 0.85rem;
+  margin-left: 0.5rem;
+}
+
+.zoomLabel {
+  font-size: 0.85rem;
+  color: var(--ifm-color-emphasis-700);
+  min-width: 3.5rem;
+  text-align: right;
+  margin-left: auto;
+}

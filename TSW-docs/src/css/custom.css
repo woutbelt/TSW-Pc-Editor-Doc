@@ -1,0 +1,136 @@
+/* --- SideFX Houdini-Style Documentation Components --- */
+
+/* Node Summary Box */
+.h-node-summary {
+  background: var(--ifm-color-emphasis-100);
+  border-left: 4px solid var(--ifm-color-emphasis-400);
+  padding: 1.25rem 1.5rem;
+  margin: 1.5rem 0 2.5rem 0;
+  border-radius: 0 var(--ifm-global-radius) var(--ifm-global-radius) 0;
+  font-size: 1.05rem;
+}
+
+.h-node-badges {
+  display: flex;
+  gap: 0.5rem;
+  margin-bottom: 1rem;
+}
+
+.h-badge {
+  font-size: 0.75rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  padding: 0.25rem 0.6rem;
+  border-radius: 3px;
+  letter-spacing: 0.5px;
+}
+
+/* Context Color Mapping (Like SOP, DOP, VOP) */
+.h-badge-context { color: #ffffff; }
+.h-badge-context[data-color="default"] { background: var(--ifm-color-emphasis-700); }
+.h-badge-context[data-color="orange"] { background: #e67e22; } /* TS2 */
+.h-badge-context[data-color="blue"] { background: #3498db; }   /* Geometry */
+.h-badge-context[data-color="red"] { background: #e74c3c; }    /* Dynamics */
+.h-badge-context[data-color="purple"] { background: #9b59b6; } /* VEX/Shaders */
+
+.h-badge-category {
+  background: var(--ifm-color-emphasis-200);
+  color: var(--ifm-color-emphasis-800);
+}
+
+/* Parameters */
+.h-parm {
+  margin-bottom: 1.75rem;
+}
+
+.h-parm-header {
+  display: flex;
+  align-items: baseline;
+  padding-bottom: 0.35rem;
+}
+
+.h-parm-name {
+  font-weight: 700;
+  font-size: 1.1rem;
+  color: var(--ifm-heading-color);
+}
+
+.h-parm-id {
+  margin-left: 0.75rem;
+  font-family: var(--ifm-font-family-monospace);
+  font-size: 0.85rem;
+  color: var(--ifm-color-emphasis-500);
+}
+
+.h-parm-meta {
+  margin-left: auto;
+  display: flex;
+  align-items: baseline;
+  gap: 1rem;
+}
+
+.h-parm-type {
+  font-size: 0.8rem;
+  font-family: var(--ifm-font-family-monospace);
+  color: var(--ifm-color-primary);
+  opacity: 0.9;
+}
+
+.h-parm-def {
+  font-family: var(--ifm-font-family-monospace);
+  font-size: 0.85rem;
+  background: var(--ifm-color-emphasis-100);
+  border: 1px solid var(--ifm-color-emphasis-200);
+  padding: 0.15rem 0.5rem;
+  border-radius: 4px;
+  color: var(--ifm-color-emphasis-800);
+}
+
+/* The signature Houdini indented description block */
+.h-parm-body {
+  padding-left: 1.25rem;
+  margin-left: 0.4rem;
+  border-left: 2px solid var(--ifm-color-emphasis-200);
+  line-height: var(--ifm-line-height-base);
+  color: var(--ifm-font-color-base);
+  margin-top: 0.25rem;
+}
+
+/* Inputs & Outputs */
+.h-input {
+  margin-bottom: 1rem;
+}
+
+.h-input-header {
+  display: flex;
+  align-items: baseline;
+  gap: 0.5rem;
+}
+
+.h-input-name {
+  font-weight: 700;
+  color: var(--ifm-heading-color);
+}
+
+.h-input-type {
+  font-family: var(--ifm-font-family-monospace);
+  font-size: 0.85rem;
+  color: var(--ifm-color-emphasis-500);
+}
+
+.h-input-body {
+  padding-left: 1.5rem;
+  margin-top: 0.2rem;
+  color: var(--ifm-color-emphasis-700);
+}
+
+.h-parm-tag {
+  font-size: 0.65rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  border: 1px solid var(--ifm-color-emphasis-300);
+  color: var(--ifm-color-emphasis-600);
+  padding: 0.1rem 0.35rem;
+  border-radius: 3px;
+  letter-spacing: 0.5px;
+}
